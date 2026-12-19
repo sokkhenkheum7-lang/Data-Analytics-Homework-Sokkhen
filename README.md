@@ -1,4 +1,3 @@
-# Data-Analytics-Homework-Sokkhen 
 # Understanding Traffic Jams and Traffic Law Awareness in Provincial Areas
 
 A data analysis project that studies why traffic jams happen in provincial areas and how much local people understand traffic laws, in order to suggest practical ways to reduce congestion and accidents.
@@ -120,4 +119,4 @@ In progress
 
 - Survey respondents and local community
 - Course: Course name and instructor
-- Author: [Kheum Sokkhen](https://github.com/sokkhenkheum)
+- Author: [Your Name](https://github.com/your-username)
