@@ -119,4 +119,4 @@ In progress
 
 - Survey respondents and local community
 - Course: Course name and instructor
-- Author: [Kheum Sokkhen ](https://github.com/kheum sokkhen)
+- Author: Kheum Sokkhen
